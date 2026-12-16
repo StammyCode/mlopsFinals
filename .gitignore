@@ -1,0 +1,7 @@
+%%writefile .gitignore
+model.joblib
+metrics.json
+wandb/
+.venv/
+__pycache__/
+.pytest_cache/
